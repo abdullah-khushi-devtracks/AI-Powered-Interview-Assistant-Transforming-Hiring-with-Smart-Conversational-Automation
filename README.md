@@ -113,7 +113,3 @@ See the [LICENSE](LICENSE) file for full details.
 
 ```
 
----
-
-Would you like me to also include a **“📊 Architecture Diagram” section** (with markdown placeholder for the image you shared earlier) to make it look like a complete GitHub project page?
-```
